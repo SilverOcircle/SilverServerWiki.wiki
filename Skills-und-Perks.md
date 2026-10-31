@@ -87,7 +87,7 @@ Der Wert in Klammern zeigt die drei Stufen.
 |---|---|---|
 | 1 | Sammler | mehr EXP aus Sammelaktivitäten (5/10/15 %) |
 | 1 | Grüner Daumen | mehr Ertrag bei der Ernte (10/20/30 %) |
-| 1 | Sammlerfokus | Pilze und Heilpflanzen werden beim Fokussieren hervorgehoben (10/20/30) |
+| 1 | Sammlerfokus | Pilze und Heilpflanzen werden beim Fokussieren hervorgehoben (10/20/30 m). Auf Stufe 3 siehst du die vollständige Beschreibung von Wildpilzen ([Ernährung](Ernaehrung#sammlerfokus)) |
 | 2 | Besonders fruchtig | Chance auf eine zusätzliche Frucht oder einen Pilz (20/40/60 %) |
 | 2 | Sorgfältige Hände | weniger Verlust beim Öffnen von Dosen mit groben Werkzeugen (10/20/30 %) |
 | 3 | Pflege über Natur | kürzere Wachstumszeit und weniger Schädlingsbefall (20/40/60 %) |

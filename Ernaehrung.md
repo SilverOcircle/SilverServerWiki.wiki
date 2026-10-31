@@ -25,7 +25,7 @@ In den Wäldern wachsen sehr viele verschiedene Wildpilze. Manche sind gute Nahr
 
 ### Pilze bestimmen
 
-- Lies die Beschreibung eines Pilzes genau. Sie beschreibt Hut, Lamellen, Stiel und Fundort wie in einem echten Bestimmungsbuch.
+- Lies die Beschreibung eines Pilzes genau. Sie beschreibt sein Aussehen wie in einem echten Bestimmungsbuch, verrät aber nicht, ob er essbar ist.
 - **Gebs Pilzführer** ist ein Bestimmungsbuch, das du wie eine Karte aufklappst. Er hilft dir, Pilze zu unterscheiden.
 - Viele essbare und giftige Pilze sehen sich ähnlich. Im Zweifel lieber nicht essen.
 
@@ -52,4 +52,7 @@ Verdorbene Pilze wirken nur halb so stark, verbrannte nur zu einem Viertel.
 
 ### Sammlerfokus
 
-Mit dem Perk **Sammlerfokus** im Skill Sammeln werden Pilze und Heilpflanzen in deiner Nähe hervorgehoben, wenn du dich fokussierst ([Skills und Perks](Skills-und-Perks)).
+Der Perk **Sammlerfokus** im Skill Sammeln hilft dir auf zwei Arten ([Skills und Perks](Skills-und-Perks)):
+
+- Pilze und Heilpflanzen in deiner Nähe werden hervorgehoben, wenn du dich fokussierst. Die Reichweite wächst mit jeder Stufe. Die Hervorhebung zeigt dir nur, wo etwas wächst, nicht ob es essbar ist.
+- Auf **Stufe 3** kennst du dich mit Pilzen aus: Du siehst die vollständige Beschreibung jedes Wildpilzes, und die verrät dir, was du über ihn wissen musst.
