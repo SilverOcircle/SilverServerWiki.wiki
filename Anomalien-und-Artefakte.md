@@ -32,6 +32,14 @@ Es gibt verschiedene Detektoren. Bessere Geräte haben eine größere Reichweite
 
 Den Otklik hat der Sammler im Angebot, den Bear bekommst du manchmal bei Yuri ([Händler und Tauschhandel](Haendler-und-Tauschhandel)).
 
+## Artefakte wirken auf dich
+
+Artefakte wirken auf deinen Körper, sobald du sie bei dir trägst, egal ob in der Hand oder irgendwo im Inventar. Jedes Artefakt hat seine eigenen Wirkungen, und fast immer ist neben etwas Gutem auch etwas Schlechtes dabei. Probier vorsichtig aus, was ein Artefakt mit dir macht.
+
+- Mehrere Artefakte derselben Sorte bringen nicht mehr als eines.
+- Solange ein Artefakt auf dich wirkt, nutzt es sich ab und geht irgendwann kaputt.
+- Willst du ein Artefakt nur transportieren, steck es in einen **kleinen Schutzkoffer**. Darin wirkt es nicht auf dich und nutzt sich auch nicht ab.
+
 ## Was mache ich mit Artefakten?
 
 Artefakte tauschst du bei **Yuri**, dem wandernden Händler, gegen seltene Ausrüstung. Er nimmt nur Wodka und Artefakte an.
