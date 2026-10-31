@@ -23,9 +23,12 @@ Einen Bausatz legst du ab und bringst dann weitere Teile an. Was am Ende entsteh
 
 **Palettenschrank-Kit**
 
-- 3 Paletten: Palettenschrank
-- 4 Paletten: großer Palettenschrank
+- 1 Palette: **Palettenregal**. Hat Plätze für 3 Holzkisten.
+- 2 Paletten: **Waffenschrank aus Holz**. Hat Platz für bis zu 8 Gewehre und 2 Munitionskisten.
+- 3 Paletten: **Palettenschrank**. Hat Plätze für Behälter wie Holzkisten, Munitionskisten, kleine Schutzkoffer, Erste-Hilfe-Kästen und wasserdichte Beutel.
+- 4 Paletten: **großer Palettenschrank**. Wie der Palettenschrank, dazu Plätze für eine komplette Ausrüstung (Waffen, Kleidung, Weste, Rucksack, Messer, Armbinde).
 
+Waffenschrank und beide Palettenschränke haben zusätzlich ein Lager mit 10 × 3 Feldern.
 **Palettenbox-Kit**
 
 Die Größe der Lagerbox hängt davon ab, wie viele Palettenrahmen du anbringst. Lagerboxen kannst du mit einem Stück Papier beschriften, zum Beispiel mit „Munition“, „Medizinisch“ oder „Werkzeug“.
