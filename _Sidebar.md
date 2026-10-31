@@ -15,6 +15,7 @@
 **Crafting**
 - [Crafting und Rezepte](Crafting-und-Rezepte)
 - [Kochen](Kochen)
+- [Ernährung](Ernaehrung)
 - [Bushcraft und Naturmedizin](Bushcraft-und-Naturmedizin)
 
 **Handel**
@@ -39,4 +40,5 @@
 - [Anomalien und Artefakte](Anomalien-und-Artefakte)
 - [Überlebensmechaniken](Ueberlebensmechaniken)
 - [Fahrzeuge](Fahrzeuge)
+- [Karte und Erkundung](Karte-und-Erkundung)
 - [Funk und PDA](Funk-und-PDA)

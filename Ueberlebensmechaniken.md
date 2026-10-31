@@ -38,6 +38,8 @@ Viele Gegenstände, die du in der Welt findest, sind verschmutzt. Das ist vor al
 
 ## Obst, Pilze und Lebensmittel
 
+Veganer und Wildpilze haben eine eigene Seite: [Ernährung](Ernaehrung).
+
 - Etwa die Hälfte aller Äpfel, Birnen und Pflaumen trägt Erreger in sich, die eine Lebensmittelvergiftung auslösen. Wasch Obst und Pilze vorher an einem Brunnen. Das entfernt diese Erreger.
 - Aus verdorbenen Äpfeln, Birnen und Pflaumen kriecht manchmal ein Wurm. Den kannst du als Köder nutzen.
 - Verdorbene Lebensmittel erkennst du an der Beschreibung: „Das riecht ein bisschen seltsam.“

@@ -28,6 +28,8 @@ Diese Tasten sind voreingestellt. Du kannst sie in den DayZ-Steuerungsoptionen �
 - Zombies können das [Zombievirus](Zombievirus) übertragen, Wölfe [Tollwut](Tollwut).
 - Neben Hunger, Durst und Gesundheit gibt es einen Wert für deine [Psyche](Psyche) und für deine Müdigkeit ([Schlaf](Schlaf)).
 - Schmutzige Arbeit macht dich dreckig, und Dreck schwächt deine Immunität ([Überlebensmechaniken](Ueberlebensmechaniken#schmutz-und-körperpflege)).
+- Deine Karte ist anfangs verdeckt und deckt sich erst beim Erkunden auf ([Karte und Erkundung](Karte-und-Erkundung)).
+- Manche Charaktere starten als Veganer, und nicht jeder Wildpilz ist essbar ([Ernährung](Ernaehrung)).
 - Gehandelt wird ohne Geld, nur durch Tausch ([Händler und Tauschhandel](Haendler-und-Tauschhandel)).
 - In der Welt liegen Bärenfallen und Landminen, und hinter geschlossenen Türen können Zombies warten ([Gefahren in der Welt](Gefahren-in-der-Welt)).
 

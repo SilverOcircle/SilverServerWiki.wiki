@@ -38,6 +38,7 @@ PvE+ heißt: Die Welt ist gefährlich, die anderen Spieler sind es nicht. Spiele
 **Crafting**
 - [Crafting und Rezepte](Crafting-und-Rezepte)
 - [Kochen](Kochen)
+- [Ernährung](Ernaehrung)
 - [Bushcraft und Naturmedizin](Bushcraft-und-Naturmedizin)
 
 **Handel**
@@ -62,6 +63,7 @@ PvE+ heißt: Die Welt ist gefährlich, die anderen Spieler sind es nicht. Spiele
 - [Anomalien und Artefakte](Anomalien-und-Artefakte)
 - [Überlebensmechaniken](Ueberlebensmechaniken)
 - [Fahrzeuge](Fahrzeuge)
+- [Karte und Erkundung](Karte-und-Erkundung)
 - [Funk und PDA](Funk-und-PDA)
 
 ## Kontakt
