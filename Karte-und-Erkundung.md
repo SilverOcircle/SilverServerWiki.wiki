@@ -12,4 +12,6 @@ Ein Gitter auf der Karte hilft dir bei der Orientierung.
 
 ## Was erhalten bleibt
 
-Was du einmal aufgedeckt hast, bleibt aufgedeckt, auch nach dem Tod und nach dem Ausloggen. Jeder Spieler hat seine eigene Karte. Was andere erkundet haben, siehst du nicht.
+Was du aufgedeckt hast, bleibt auch nach dem Ausloggen erhalten. **Wenn du stirbst, ist deine Karte wieder komplett verdeckt**, und du musst die Gegend neu erkunden.
+
+Jeder Spieler hat seine eigene Karte. Was andere erkundet haben, siehst du nicht.
