@@ -15,6 +15,7 @@ Der Server startet alle vier Stunden neu. Nach jedem Restart werden unter andere
 Diese Tasten sind voreingestellt. Du kannst sie in den DayZ-Steuerungsoptionen ändern.
 
 - **I** öffnet das Skill-Menü ([Skills und Perks](Skills-und-Perks)).
+- **M** nimmt deine Karte in die Hand und öffnet sie ([Karte und Erkundung](Karte-und-Erkundung)).
 - **P** öffnet das PDA, wenn du eins ausgerüstet hast ([Funk und PDA](Funk-und-PDA)).
 - **X** legt den Gegenstand in deinen Händen direkt dort ab, wo du hinschaust ([Überlebensmechaniken](Ueberlebensmechaniken#gegenstände-schnell-ablegen)).
 
