@@ -47,7 +47,7 @@ Die Regeln:
 
 Der Gewinn wird beim Start jeder Runde ausgelost und steht unten im Wettbewerbsmenü. Er besteht aus:
 
-- sechs verschiedenen Gegenständen aus einem Gewinnpool, zum Beispiel Jagdmesser, Feldflasche, Kompass, Sammel- und Überlebensbuch oder Munitionsschachteln
+- drei verschiedenen Gegenständen aus einem Gewinnpool, zum Beispiel Jagdmesser, Feldflasche, Kompass, Sammel- und Überlebensbuch oder Munitionsschachteln
 - 1000 EXP in einer zufälligen Fertigkeit, die noch nicht voll ist
 
 ## Gewinn abholen
