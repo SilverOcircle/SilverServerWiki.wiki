@@ -104,5 +104,4 @@ Im Feuerholzlager bewahrst du Brennholz auf, außerdem Stöcke, Rinde, Papier un
 - Möbel zerlegst du mit Schraubendreher oder Zange. Dabei bekommst du die Materialien zurück.
 - Offene Schränke und Kisten schließen sich nach fünf Minuten und bei jedem Restart von selbst.
 - **Der Inhalt des Mülleimers wird bei jedem Restart gelöscht.** Leg dort nichts ab, was du behalten willst.
-- Auf Palettenbetten und -sofas kannst du dich hinlegen oder hinsetzen.
 - Im Gewächshaus kannst du auch im Winter anbauen, siehe [Jahreszeiten](Jahreszeiten#gartenbau-im-winter).
