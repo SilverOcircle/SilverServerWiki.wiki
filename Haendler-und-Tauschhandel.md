@@ -63,7 +63,7 @@ Wer früh nach einem Restart vorbeikommt, hat die besten Chancen.
 > Irgendwo auf der Insel zieht ein zweiter Händler umher. Die meisten kennen nur seinen Namen: Yuri. Er taucht plötzlich auf und verschwindet wieder.
 
 - Yuri steht nach jedem Restart an einem anderen Ort. Auf der Karte ist sein Standort mit **Yuri** markiert.
-- Er nimmt **ausschließlich Wodka und Artefakte** an.
+- Er nimmt **nur Wodka, Artefakte, gegerbtes Leder und Lederkleidung** (Lederjacke, Lederhose, Lederweste) an.
 - Sein Angebot wechselt jede Stunde. Er hat immer nur wenige Dinge gleichzeitig im Angebot.
 - Was du ihm gibst, behält er für sich. Es taucht nicht in seinem Angebot auf.
 

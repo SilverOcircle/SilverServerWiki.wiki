@@ -42,4 +42,4 @@ Artefakte wirken auf deinen Körper, sobald du sie bei dir trägst, egal ob in d
 
 ## Was mache ich mit Artefakten?
 
-Artefakte tauschst du bei **Yuri**, dem wandernden Händler, gegen seltene Ausrüstung. Er nimmt nur Wodka und Artefakte an.
+Artefakte tauschst du bei **Yuri**, dem wandernden Händler, gegen seltene Ausrüstung. Außer Artefakten nimmt er nur Wodka, gegerbtes Leder und Lederkleidung an.
