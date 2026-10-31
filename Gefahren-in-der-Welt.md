@@ -50,6 +50,27 @@ Das lockt sie an:
 
 Getrocknetes oder verbranntes Fleisch riecht nicht. Wölfe können [Tollwut](Tollwut) übertragen, Wolfs- und Bärenangriffe können dir außerdem das Bein brechen.
 
+## Gaswolken
+
+Auf unseren Servern gibt es zwei Arten von Giftgas, und sie brauchen unterschiedlichen Schutz.
+
+### Dynamische Gaswolken
+
+Diese Gaswolken tauchen immer wieder an wechselnden Orten auf und verschwinden nach einer Weile. Für sie gelten die Regeln von Namalsk: Es kommt nur auf deine Atemwege an.
+
+- Eine **Gasmaske mit Filter** reicht als Schutz. Schutzanzug, Handschuhe und Stiefel brauchst du hier nicht.
+- Alternativ schützt ein LEHS-Helm, solange er unter Druck steht.
+- Ohne Schutz musst du husten und vergiftest dich mit jeder Sekunde im Gas stärker.
+- In der Gaswolke verbraucht die Maske ihren Filter deutlich schneller. Nimm Ersatzfilter mit.
+
+### Feste Gaszonen
+
+Die festen Gaszonen sind immer an derselben Stelle. Hier gelten die normalen DayZ-Regeln: Du brauchst die **komplette ABC-Schutzausrüstung**, also Gasmaske mit Filter, Schutzanzug (Jacke, Hose, Kapuze), Schutzhandschuhe und Schutzstiefel. Nur die Maske reicht hier nicht.
+
+### Bei einer Vergiftung
+
+Chemische Vergiftung erkennst du an Husten und später an Erbrechen. Der Bluttest zeigt sie dir an ([Überlebensmechaniken](Ueberlebensmechaniken#bluttest)).
+
 ## Anomalien
 
 Anomalien machen bestimmte Gebiete besonders gefährlich. In Anomaliezonen findest du seltene Artefakte, die du mit einem Detektor aufspürst. Mehr dazu unter [Anomalien und Artefakte](Anomalien-und-Artefakte).
