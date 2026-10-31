@@ -87,17 +87,6 @@ Mit Blut eingeschmierte Kleidung macht dich für Infizierte schwerer wahrnehmbar
 | Explosivbolzen | Armbrustbolzen + Granate, Plastiksprengstoff, Claymore, improvisierter Sprengsatz oder 40-mm-Sprenggranate |
 | Chembolzen | Armbrustbolzen + Chemiegranate oder 40-mm-Chemiegranate |
 
-## Barrikaden
-
-| Ergebnis | Zutaten |
-|---|---|
-| Fenster-Kit | 2× kurzer Stock + Seil, am Fenster platzieren |
-| Basis-Barrikade | 2× Holzbrett + 14 Nägel + Hammer oder Axt |
-| Weitere Bretter | 3× Holzbrett + 14 Nägel + Hammer oder Axt |
-| Vorhang | 5× Jutestreifen + Nähset, am Fensterrahmen anbringen |
-
-Barrikaden kannst du nur in deinem eigenen Territorium bauen, siehe [Territorien und Basenbau](Territorien-und-Basenbau).
-
 ## Sonstiges
 
 - Aus einer Streichholzschachtel nimmst du einzelne Streichhölzer heraus und zündest sie an. Einzelne Streichhölzer lassen sich zurück in die Schachtel stecken.

@@ -28,7 +28,6 @@ Wer das Zahlenschloss an der Flagge mit dem richtigen Code öffnet, wird dauerha
 Folgende Dinge kannst du nur aufstellen, wenn du zu einem Territorium gehörst:
 
 - Zäune und Wachtürme
-- Tür- und Fensterbarrikaden
 - Trockengestelle
 - Bauteile wie Fundamente, Wände, Böden, Decken, Dächer, Treppen, Türen, Tore, Fenster und Rampen
 - Möbel und Einrichtung wie Fassofen, Palettenschränke, Palettenboxen, Werkbank, Reparaturbank, Gewächshaus, Mülleimer, Holz- und Stammlager und der alte Kühlschrank

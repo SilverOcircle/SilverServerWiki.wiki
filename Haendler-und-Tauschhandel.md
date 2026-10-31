@@ -38,7 +38,7 @@ Einige Dinge nimmt er nicht an, darunter:
 
 - Behälter wie Fässer und Kisten
 - einfache Bastelmaterialien wie Lappen, Jutestreifen, Steine, Feuerholz, Rinde, Knochen, Stöcke und Haken
-- Bausätze (Zaun, Wachturm, Unterstand, Flaggenmast, Barrikaden) und Flaggen
+- Bausätze (Zaun, Wachturm, Unterstand, Flaggenmast) und Flaggen
 - Feuerstellen, Kochgestelle und Fackeln
 - Köder, Würmer, Innereien und einfache Fallen
 - Samen, Schienen, leere Dosen und Gläser
