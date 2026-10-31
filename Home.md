@@ -1,3 +1,5 @@
+![Silver Server – Survival Wiki](images/banner.svg)
+
 # Willkommen bei den Überlebensprofis
 
 Das ist das Spielerhandbuch für **GER Überlebensprofis**, unsere deutschsprachigen PvE+-Survival-Server für DayZ. Hier steht, wie die Dinge auf unseren Servern funktionieren: Regeln, eigene Spielmechaniken, Händler, Wettbewerbe und alles, was sich vom normalen DayZ unterscheidet.

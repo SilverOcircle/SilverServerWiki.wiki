@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="500" viewBox="0 0 1500 500" role="img" aria-labelledby="title desc">
+  <title id="title">Silver Server — Survival Wiki</title>
+  <desc id="desc">Dunkler Survival-Banner mit stilisiertem Wald, verlassenem Außenposten und silbernem Kompassschild.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#26302d"/><stop offset=".52" stop-color="#111715"/><stop offset="1" stop-color="#080b0a"/></linearGradient>
+    <linearGradient id="mist" x2="1" y2="0"><stop stop-color="#aeb5ad" stop-opacity="0"/><stop offset=".5" stop-color="#aeb5ad" stop-opacity=".16"/><stop offset="1" stop-color="#aeb5ad" stop-opacity="0"/></linearGradient>
+    <linearGradient id="steel" x2="0" y2="1"><stop stop-color="#d2d5ce"/><stop offset=".42" stop-color="#89918b"/><stop offset="1" stop-color="#48514d"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#748178" stop-opacity=".36"/><stop offset="1" stop-color="#111715" stop-opacity="0"/></radialGradient>
+    <pattern id="grain" width="90" height="90" patternUnits="userSpaceOnUse"><path d="M8 14h2m37 9h1M16 70h1m53-31h2M44 84h1M82 8h1" stroke="#c8ccc2" stroke-opacity=".13" stroke-width="1"/><circle cx="30" cy="41" r=".7" fill="#d5d7cf" opacity=".13"/><circle cx="78" cy="69" r=".8" fill="#d5d7cf" opacity=".1"/></pattern>
+    <filter id="shadow" x="-.3" y="-.3" width="1.6" height="1.6"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <rect width="1500" height="500" fill="url(#bg)"/>
+  <ellipse cx="760" cy="282" rx="620" ry="270" fill="url(#glow)"/>
+  <path d="M0 292 72 159l68 133 54-108 71 108 62-157 75 157 83-129 60 129 67-181 79 181 64-122 70 122 67-171 83 171 66-119 77 119 64-149 72 149 78-128 70 128v208H0Z" fill="#111a16" opacity=".91"/>
+  <path d="M0 337 91 178l73 159 63-122 66 122 83-162 79 162 73-126 67 126 72-179 82 179 78-136 64 136 85-157 77 157 71-111 71 111 68-154 84 154 72-128 78 128v163H0Z" fill="#0b100e"/>
+  <g fill="#080c0a" opacity=".9">
+    <path d="M108 500V286l-46 45 46-112 45 112-37-30v199Zm174 0V270l-54 53 54-136 55 136-44-39v216Zm103 0V328l-38 35 38-99 41 99-32-31v168Zm827 0V281l-52 47 52-129 50 129-41-34v206Zm130 0V251l-57 57 57-143 58 143-45-39v231Zm91 0V320l-37 34 37-98 40 98-31-29v175Z"/>
+  </g>
+  <path d="M0 379q210-64 405-11t383 3q226-76 421-3t291 2v130H0Z" fill="#151c18"/>
+  <path d="M0 357h1500v44H0Z" fill="url(#mist)" opacity=".54"/>
+  <g opacity=".72" fill="#0b0e0d" stroke="#4c554f" stroke-width="2">
+    <path d="M1155 332v-68l27-24 29 24v68Zm-11-68h76m-59 0v68m25-67v67m-70 0h108"/>
+    <path d="M1203 240v-37h27v57m-92 72h121"/>
+    <path d="M1198 278h15v22h-15z" fill="#879085" opacity=".3"/>
+  </g>
+  <path d="M0 451q240-46 500-10t480 3q279-46 520 5v51H0Z" fill="#080b09"/>
+  <g transform="translate(750 225)">
+    <circle r="132" fill="#050807" opacity=".56" filter="url(#shadow)"/>
+    <path d="M0-139 103-103 139 0 103 103 0 139-103 103-139 0-103-103Z" fill="#111715" stroke="#78817a" stroke-width="3"/>
+    <path d="M0-127 94-94 127 0 94 94 0 127-94 94-127 0-94-94Z" fill="none" stroke="#414b45" stroke-width="2"/>
+    <path d="m0-95 14 77 70 18-70 14L0 91l-14-77-70-14 70-18Z" fill="url(#steel)" opacity=".88"/>
+    <circle r="39" fill="#111715" stroke="#aeb4ad" stroke-width="2"/>
+    <path d="M-20 20 0-30 20 20 0 9Z" fill="#c4c9c1"/>
+    <circle r="7" fill="#202723" stroke="#c5c9c2" stroke-width="2"/>
+    <path d="M0-118v18m0 200v18m118-118h-18m-200 0h-18" stroke="#a5aca4" stroke-width="3"/>
+    <path d="M-84-84l13 13m142 142 13 13m0-168L71-71M-71 71l-13 13" stroke="#59625b" stroke-width="3"/>
+  </g>
+  <rect x="0" y="0" width="1500" height="500" fill="url(#grain)"/>
+  <path d="M78 76h1344M78 424h1344" stroke="#929b91" stroke-opacity=".32" stroke-width="1"/>
+  <path d="M78 76h76m1268 0h-76M78 424h76m1268 0h-76" stroke="#bdc2b8" stroke-opacity=".72" stroke-width="3"/>
+  <text x="750" y="367" text-anchor="middle" fill="#080b09" stroke="#080b09" stroke-width="7" paint-order="stroke" font-family="Impact, 'Arial Narrow', sans-serif" font-size="70" font-weight="900" letter-spacing="11">SILVER SERVER</text>
+  <text x="750" y="367" text-anchor="middle" fill="url(#steel)" font-family="Impact, 'Arial Narrow', sans-serif" font-size="70" font-weight="900" letter-spacing="11">SILVER SERVER</text>
+  <path d="M482 388h116m304 0h116" stroke="#838b82" stroke-width="2" opacity=".78"/>
+  <text x="750" y="405" text-anchor="middle" fill="#c1c5bc" font-family="Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="8">SURVIVAL WIKI</text>
+  <text x="750" y="457" text-anchor="middle" fill="#858e84" font-family="Arial, sans-serif" font-size="11" letter-spacing="4" opacity=".8">FIELD NOTES · KNOWLEDGE · SURVIVAL</text>
+</svg>
