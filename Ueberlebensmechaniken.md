@@ -108,6 +108,17 @@ Fasst du einen heißen Gegenstand ohne Handschuhe an, verbrennst du dich: Du nim
 - Mit einem Gasbrenner kannst du gefrorene Nahrung und andere Gegenstände aufheizen.
 - Ein Topf mit Inhalt passt nicht ins Inventar. Einen Gaskocher kannst du nur einpacken, wenn er aus ist und kein Topf darauf steht.
 
+## Holzstapel
+
+![Holzstapel in der Welt](images/feuerholz.jpg)
+
+An vielen Orten liegen Holzstapel und Holzvorräte, zum Beispiel an Häusern, im Wald und auf Militärgeländen. Dort kannst du dir Feuerholz holen.
+
+- **Mit Beil oder Axt** geht es schnell und gefahrlos. Das Werkzeug nutzt sich dabei ab.
+- **Mit bloßen Händen** dauert es länger, und du kannst dir an den Holzsplittern eine Blutung holen. Handschuhe schützen davor, nehmen dabei aber Schaden.
+
+Jeder Stapel gibt nur ein paar Scheite her, manche sind schon leer. Ist ein Stapel aufgebraucht, sagt dir dein Charakter, dass das restliche Holz nass und verrottet ist.
+
 ## Obstbäume und Sträucher schütteln
 
 An Apfel-, Birnen- und Pflaumenbäumen sowie an Hagebutten- und Holundersträuchern kannst du mit **Schütteln** Früchte herunterholen. Nicht jeder Versuch klappt. Manche Früchte fallen schon getrocknet oder verdorben herunter.
