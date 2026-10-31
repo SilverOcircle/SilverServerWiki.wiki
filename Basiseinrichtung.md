@@ -16,7 +16,6 @@ Die Holzpalette ist das Grundmaterial für fast alles auf dieser Seite.
 | Palettenschrank-Kit | Palette + 8 Bretter |
 | Palettenbox-Kit | Palette + 8 Bretter |
 | Spezialkit | Palette + 10 Bretter |
-| Fassofen | Fass + Metallsäge |
 
 ## Was aus den Bausätzen wird
 
@@ -40,7 +39,7 @@ Die Größe der Lagerbox hängt davon ab, wie viele Palettenrahmen du anbringst.
 
 **Fassofen**
 
-Füge dem Bausatz 10 Metallplatten hinzu, um den Ofen zu platzieren. Der Fassofen ist für den Innenbereich gedacht.
+Den Bausatz bekommst du nur an der [Werkbank](#rezepte-an-der-werkbank). Füge ihm 10 Metallplatten hinzu, um den Ofen zu platzieren. Der Fassofen ist für den Innenbereich gedacht.
 
 ## Die Werkbank
 
@@ -57,6 +56,7 @@ Du legst das Material an die Werkbank, nimmst das passende Werkzeug in die Hand 
 - **Alter Kühlschrank**: 10 Metallplatten, Metalldraht und ein Elektronik-Reparaturset mit mindestens 25 % Füllstand. Werkzeug: Schraubendreher. Der Draht wird verbraucht, vom Reparaturset gehen 25 % ab.
 - **Solarpanel**: dasselbe Material wie beim Kühlschrank. Werkzeug: Lötlampe mit genug Gas.
 - **Feuerholzlager**: 4 Metallplatten. Werkzeug: Lötlampe mit genug Gas.
+- **Fassofen-Bausatz**: 15 Metallplatten, 50 Nägel und ein Metallrohr. Werkzeug: Lötlampe mit genug Gas. Das Rohr wird verbraucht.
 
 Mit gebrochenen Beinen kannst du an der Werkbank nichts herstellen.
 
