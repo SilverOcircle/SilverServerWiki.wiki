@@ -50,6 +50,29 @@ Das lockt sie an:
 
 Getrocknetes oder verbranntes Fleisch riecht nicht. Wölfe können [Tollwut](Tollwut) übertragen, Wolfs- und Bärenangriffe können dir außerdem das Bein brechen.
 
+## Artillerieschläge
+
+![Artillerie-Rauchgranate](images/artillerie.jpg)
+
+Es gibt besondere Rauchgranaten, mit denen man einen Artillerieschlag anfordert. Du bekommst sie gelegentlich bei Yuri, dem wandernden Händler ([Händler und Tauschhandel](Haendler-und-Tauschhandel)).
+
+So läuft ein Schlag ab:
+
+1. Jemand zieht den Stift der Granate.
+2. Nach 10 bis 20 Sekunden hörst du in der Ferne Artilleriefeuer.
+3. 15 bis 30 Sekunden später schlagen 9 bis 12 Geschosse im Umkreis von etwa 30 Metern um die Granate ein.
+
+Wenn du in der Nähe einer qualmenden Rauchgranate das Artilleriefeuer hörst: Lauf weg oder geh in ein Gebäude.
+
+- Unter einem Dach bist du sicher. Im Freien bricht dir ein Treffer die Beine und verursacht Blutungen.
+- Infizierte und Tiere sterben sofort, auch unter einem Dach.
+- Bäume werden umgerissen.
+- Fahrzeuge in der Nähe werden beschädigt, zum Beispiel Motor, Tank, Räder, Türen oder Motorhaube.
+
+Bei der **Chemie-Variante** schlägt ein einzelnes Geschoss ein, das zusätzlich eine Giftgaswolke freisetzt.
+
+Die Granaten gegen andere Spieler oder deren Besitz einzusetzen, ist verboten ([Serverregeln](Serverregeln)).
+
 ## Gaswolken
 
 Auf unseren Servern gibt es zwei Arten von Giftgas, und sie brauchen unterschiedlichen Schutz.
