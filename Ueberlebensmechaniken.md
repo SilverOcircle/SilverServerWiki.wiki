@@ -16,6 +16,22 @@ Du kannst einen aufgebauten Schlafsack als Respawnpunkt wählen. Geh an den Schl
 
 Wenn ein Spieler stirbt, stößt er oft einen Todesschrei aus. Der Schrei ist weit zu hören und lockt Infizierte im Umkreis von etwa 120 Metern an. Wo jemand gestorben ist, wird es also schnell ungemütlich.
 
+## Gräber
+
+![Ein Spielergrab mit Holzkreuz](images/graeber.jpg)
+
+Stirbt ein Charakter, der mindestens 45 Minuten überlebt hat, erscheint nach dem nächsten Server-Restart an der Todesstelle ein Grab mit einem Holzkreuz.
+
+Auf dem Kreuz steht, wer hier liegt, wann er gestorben ist, wie lange er überlebt hat und woran er gestorben ist, zum Beispiel „durch einen Infizierten“ oder „durch Verblutung“.
+
+Unter dem Kreuz liegt das Skelett des Toten. Du kannst das Grab wie ein Versteck mit einer Schaufel ausgraben. Am Skelett findest du einen Teil seiner Ausrüstung:
+
+- die meisten Kleidungsstücke,
+- etwa zwei Drittel der übrigen Gegenstände,
+- alles in schlechterem Zustand als vorher.
+
+Beim Ausgraben verschwindet das Kreuz. Zwischen zwei Gräbern liegen immer mindestens zehn Meter.
+
 ## Krankheiten erkennen
 
 Bei Cholera, Salmonellen, Erkältung, Grippe, Lungenentzündung, Vergiftung und Kuru zeigt dir das Spiel kein Krankheitssymbol an. Du merkst die Krankheit nur an den Symptomen wie Erbrechen, Niesen, Husten oder Lachanfällen. Sicherheit gibt dir ein Bluttest (siehe unten).

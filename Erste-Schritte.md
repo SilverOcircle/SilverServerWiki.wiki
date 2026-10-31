@@ -38,7 +38,8 @@ Diese Tasten sind voreingestellt. Du kannst sie in den DayZ-Steuerungsoptionen �
 
 - Beim Tod verlierst du einen Teil deiner Skill-Erfahrung ([Skills und Perks](Skills-und-Perks)).
 - Hast du vorher einen Schlafsack als Respawnpunkt gewählt, kannst du dort wieder einsteigen ([Überlebensmechaniken](Ueberlebensmechaniken#respawnpunkt-am-schlafsack)).
-- Hat dein Charakter mindestens 45 Minuten überlebt, erscheint nach dem nächsten Restart an der Todesstelle ein Grab. Den Körper kannst du dort ausgraben.
+- Hat dein Charakter mindestens 45 Minuten überlebt, erscheint nach dem nächsten Restart an der Todesstelle ein Grab. Dort kannst du einen Teil deiner Ausrüstung wieder ausgraben ([Überlebensmechaniken](Ueberlebensmechaniken#gräber)).
+- Deine Karte ist nach dem Tod wieder komplett verdeckt ([Karte und Erkundung](Karte-und-Erkundung)).
 
 ## Eine Basis gründen
 
