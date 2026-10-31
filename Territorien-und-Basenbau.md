@@ -78,6 +78,26 @@ Mehr als fünf Stufen gehen nicht. Die erreichte Stufe steht ebenfalls im Flagge
 
 Blueprints bekommst du beim Sammler. Er hat nur wenige davon und füllt sie nach jedem Restart wieder auf. Siehe [Händler und Tauschhandel](Haendler-und-Tauschhandel).
 
+## Gelände freiräumen
+
+In deinem eigenen Territorium kannst du störende Felsen, Baumstümpfe, umgestürzte Bäume und Büsche entfernen, um Platz für deine Basis zu schaffen. Schau das Objekt mit dem passenden Werkzeug in der Hand an und wähle **Zerstören**.
+
+| Werkzeug | Was du damit entfernst |
+|---|---|
+| Beil, Axt | Büsche, Baumstümpfe, umgestürzte Bäume |
+| Schaufel | Büsche, Felsen |
+| Spitzhacke | Büsche, Baumstümpfe, umgestürzte Bäume, Felsen |
+
+Das Werkzeug nimmt dabei Schaden, bei Felsen am meisten.
+
+Entfernte Objekte bleiben nicht für immer weg:
+
+- Büsche wachsen nach etwa 14 Tagen nach.
+- Felsen kommen nach etwa 30 Tagen zurück.
+- Baumstümpfe kommen nach etwa 60 Tagen zurück.
+
+Außerhalb deines Territoriums geht das nicht.
+
 ## Territorium abbauen
 
 Zum Abbauen eines Territoriums brauchst du einen Vorschlaghammer.
