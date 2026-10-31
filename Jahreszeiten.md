@@ -21,6 +21,7 @@ Temperaturen, Tageslänge und Gartenbau sind wie im normalen DayZ.
 - Die Tage sind kurz, und die Sonne steht tief.
 - In Gebäuden ist es nur wenig wärmer als draußen, und Wärmequellen helfen weniger.
 - Es gibt Wetterereignisse wie auf Namalsk (siehe unten).
+- Obstbäume und Sträucher tragen keine Früchte, Schütteln bringt nichts.
 
 Kleide dich warm, halte Feuer am Laufen und plane deine Wege so, dass du unterwegs Unterschlupf findest.
 

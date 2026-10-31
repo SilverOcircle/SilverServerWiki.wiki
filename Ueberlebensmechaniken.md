@@ -96,6 +96,8 @@ Fasst du einen heißen Gegenstand ohne Handschuhe an, verbrennst du dich: Du nim
 
 An Apfel-, Birnen- und Pflaumenbäumen sowie an Hagebutten- und Holundersträuchern kannst du mit **Schütteln** Früchte herunterholen. Nicht jeder Versuch klappt. Manche Früchte fallen schon getrocknet oder verdorben herunter.
 
+Im Winter tragen die Bäume und Sträucher keine Früchte. Schütteln bringt dann nichts.
+
 Hagebutten und Holunderbeeren geben dir nach dem Essen einen kurzen Immunitätsschub.
 
 ## Jagd und Leder
