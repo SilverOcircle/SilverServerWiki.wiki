@@ -44,10 +44,60 @@ Füge dem Bausatz 10 Metallplatten hinzu, um den Ofen zu platzieren. Der Fassofe
 
 ## Die Werkbank
 
-An der Werkbank stellst du weitere Dinge her:
+Die Werkbank hat eine Schublade, die du öffnen und schließen kannst. Ist sie offen, kommst du an das Lager (10 × 4 Felder) und an die Plätze für Werkzeug und Material.
 
-- **Alter Kühlschrank**: 10 Metallplatten, Metalldraht und ein Elektronik-Reparaturset mit mindestens 25 % Füllstand an der Werkbank anbringen. Lebensmittel halten im Kühlschrank länger.
-- **Feuerholzlager**: 4 Metallplatten an der Werkbank anbringen.
+- **Werkzeugplätze**: Hammer, Beil, Spitzhacke, Zange, Säge, Schraubendreher, Schaufel, Vorschlaghammer und Rohrzange
+- **Materialplätze**: Metallplatten, Metalldraht, Nägel, Bretter, Rohre, Epoxidkitt und Elektronik-Reparaturset
+
+### Rezepte an der Werkbank
+
+Du legst das Material an die Werkbank, nimmst das passende Werkzeug in die Hand und schaust auf die Werkbank. Dann erscheint die Aktion „Herstellen“. Das fertige Teil steht danach als Bausatz neben der Werkbank, und du stellst es wie die anderen Bausätze auf.
+
+- **Reparaturbank**: 10 Metallplatten, 30 Nägel und 10 Bretter. Werkzeug: Schraubendreher.
+- **Alter Kühlschrank**: 10 Metallplatten, Metalldraht und ein Elektronik-Reparaturset mit mindestens 25 % Füllstand. Werkzeug: Schraubendreher. Der Draht wird verbraucht, vom Reparaturset gehen 25 % ab.
+- **Solarpanel**: dasselbe Material wie beim Kühlschrank. Werkzeug: Lötlampe mit genug Gas.
+- **Feuerholzlager**: 4 Metallplatten. Werkzeug: Lötlampe mit genug Gas.
+
+Mit gebrochenen Beinen kannst du an der Werkbank nichts herstellen.
+
+## Die Reparaturbank
+
+An der Reparaturbank reparierst du Ausrüstung, ohne das Reparaturset in die Hand zu nehmen. So geht es:
+
+1. Lege die Reparatursets an die Bank. Es gibt Plätze für Waffenreinigungsset, Nähset, Lederreparaturset, Schleifstein, Reifenreparaturset, Elektronik-Reparaturset, Epoxidkitt und einen Amboss.
+2. Nimm den beschädigten Gegenstand in die Hand.
+3. Schau auf die Bank und halte „Reparieren“ gedrückt.
+
+Die Bank sucht sich selbst das passende Set aus, also dasselbe, mit dem du den Gegenstand auch von Hand reparieren würdest.
+
+- Pro Durchgang steigt der Zustand um eine Stufe.
+- Repariert wird höchstens bis „abgenutzt“. Neuwertig wird an der Bank nichts.
+- Gegenstände, die schon „abgenutzt“ oder besser sind, kannst du nicht reparieren. Ruinierte Gegenstände auch nicht.
+- Die Bank verbraucht nur halb so viel vom Reparaturset wie eine Reparatur von Hand.
+
+**Der Amboss** liegt irgendwo in der Welt herum, herstellen kannst du ihn nicht. An der Reparaturbank reparierst du mit ihm Werkzeuge, für die es sonst kein Reparaturset gibt: Schaufel, Hammer, Vorschlaghammer, Brechstange und Streitkolben. Der Amboss nutzt sich dabei wie ein Reparaturset ab.
+
+## Der Kühlschrank
+
+Im Kühlschrank (10 × 12 Felder) lagerst du nur Lebensmittel und Getränke. Damit er kühlt, braucht er eine LKW-Batterie, die du am Kühlschrank anbringst.
+
+- Solange die Batterie Strom hat, wird alles Essen darin auf −10 °C gekühlt und gefriert. Solange es gefroren ist, verdirbt es nicht.
+- Der Kühlschrank zieht die ganze Zeit Strom aus der Batterie, auch wenn er geschlossen ist. Ist sie leer, kühlt er nicht mehr.
+- Mit dem [Solarpanel](#das-solarpanel) lädst du die Batterie wieder auf.
+
+## Das Solarpanel
+
+Das Solarpanel lädt eine LKW-Batterie, die du am Panel anbringst. Damit es lädt, muss es
+
+- unter freiem Himmel stehen (nicht unter einem Dach),
+- eingeschaltet sein (Hebel am Panel) und
+- Tag sein. Nachts lädt es nicht.
+
+Ist die Batterie voll, hört das Laden von selbst auf. Ein beschädigtes Panel lädt langsamer.
+
+## Das Feuerholzlager
+
+Im Feuerholzlager bewahrst du Brennholz auf, außerdem Stöcke, Rinde, Papier und Lumpen zum Anzünden. Je mehr Holz drin liegt, desto voller sieht das Lager aus.
 
 ## Gut zu wissen
 
