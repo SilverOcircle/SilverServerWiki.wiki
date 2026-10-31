@@ -8,6 +8,7 @@
 
 **Basis und Fortschritt**
 - [Territorien und Basenbau](Territorien-und-Basenbau)
+- [Bauen](Bauen)
 - [Basiseinrichtung](Basiseinrichtung)
 - [Skills und Perks](Skills-und-Perks)
 
@@ -25,6 +26,7 @@
 - [Survivor-Missionen](Survivor-Missionen)
 
 **Gesundheit**
+- [Verletzungen und Schmerz](Verletzungen-und-Schmerz)
 - [Zombievirus](Zombievirus)
 - [Tollwut](Tollwut)
 - [Wundinfektion](Wundinfektion)
@@ -32,6 +34,7 @@
 - [Schlaf](Schlaf)
 
 **Welt und Überleben**
+- [Infizierte](Infizierte)
 - [Gefahren in der Welt](Gefahren-in-der-Welt)
 - [Anomalien und Artefakte](Anomalien-und-Artefakte)
 - [Überlebensmechaniken](Ueberlebensmechaniken)

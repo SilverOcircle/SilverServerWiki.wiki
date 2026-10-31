@@ -23,6 +23,8 @@ Diese Tasten sind voreingestellt. Du kannst sie in den DayZ-Steuerungsoptionen �
 - Auf Chernarus gibt es Fahrzeuge. Auf Namalsk gibt es nur Boote, dort bist du an Land zu Fuß unterwegs. Auf dem Motorrad rettet dich ein Helm bei Stürzen ([Fahrzeuge](Fahrzeuge)).
 - Bei vielen Krankheiten zeigt das Spiel kein Krankheitssymbol. Ein Bluttest verrät dir, was du hast ([Überlebensmechaniken](Ueberlebensmechaniken#krankheiten-erkennen)).
 - Viele gefundene Gegenstände sind verschmutzt. Bei Verbänden und anderen medizinischen Dingen kann das zu Infektionen führen ([Wundinfektion](Wundinfektion)).
+- Die [Infizierten](Infizierte) hören, riechen und suchen nach dir und brechen Türen auf.
+- Verletzungen sind aufwendiger: Schmerz, tiefe Wunden, Brüche und Kugeln im Körper brauchen jeweils eigene Behandlung ([Verletzungen und Schmerz](Verletzungen-und-Schmerz)).
 - Zombies können das [Zombievirus](Zombievirus) übertragen, Wölfe [Tollwut](Tollwut).
 - Neben Hunger, Durst und Gesundheit gibt es einen Wert für deine [Psyche](Psyche) und für deine Müdigkeit ([Schlaf](Schlaf)).
 - Schmutzige Arbeit macht dich dreckig, und Dreck schwächt deine Immunität ([Überlebensmechaniken](Ueberlebensmechaniken#schmutz-und-körperpflege)).

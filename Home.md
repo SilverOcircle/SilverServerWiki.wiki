@@ -31,6 +31,7 @@ PvE+ heißt: Die Welt ist gefährlich, die anderen Spieler sind es nicht. Spiele
 
 **Basis und Fortschritt**
 - [Territorien und Basenbau](Territorien-und-Basenbau)
+- [Bauen](Bauen)
 - [Basiseinrichtung](Basiseinrichtung)
 - [Skills und Perks](Skills-und-Perks)
 
@@ -48,6 +49,7 @@ PvE+ heißt: Die Welt ist gefährlich, die anderen Spieler sind es nicht. Spiele
 - [Survivor-Missionen](Survivor-Missionen)
 
 **Gesundheit**
+- [Verletzungen und Schmerz](Verletzungen-und-Schmerz)
 - [Zombievirus](Zombievirus)
 - [Tollwut](Tollwut)
 - [Wundinfektion](Wundinfektion)
@@ -55,6 +57,7 @@ PvE+ heißt: Die Welt ist gefährlich, die anderen Spieler sind es nicht. Spiele
 - [Schlaf](Schlaf)
 
 **Welt und Überleben**
+- [Infizierte](Infizierte)
 - [Gefahren in der Welt](Gefahren-in-der-Welt)
 - [Anomalien und Artefakte](Anomalien-und-Artefakte)
 - [Überlebensmechaniken](Ueberlebensmechaniken)

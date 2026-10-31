@@ -73,12 +73,12 @@ Lederkleidung färbst du mit Baumrinde:
 
 ### Tarnung gegen Zombies
 
-Lederkleidung (Jacke, Hose, Weste) kannst du einschmieren:
+Lederkleidung kannst du einschmieren:
 
-- mit **Blut und Eingeweiden**: Innereien
-- mit **Gras**: Pflanzenmaterial
+- mit **Blut und Eingeweiden**: Innereien (Jacke, Hose, Weste, Handschuhe)
+- mit **Gras**: Pflanzenmaterial (Jacke, Hose, Weste)
 
-Eingeschmierte Kleidung macht dich für Zombies schwerer wahrnehmbar. Je mehr eingeschmierte Kleidung du trägst, desto stärker der Effekt.
+Mit Blut eingeschmierte Kleidung macht dich für Infizierte schwerer wahrnehmbar. Je mehr davon du trägst, desto stärker der Effekt. Mit Gras eingeschmierte Kleidung ist nur Tarnfarbe fürs Auge, gegen Infizierte hilft sie nicht. Mehr zu den Infizierten unter [Infizierte](Infizierte).
 
 ## Munition
 

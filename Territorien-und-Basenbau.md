@@ -2,6 +2,8 @@
 
 Auf unseren Servern baust du deine Basis innerhalb eines **Territoriums**. Ein Territorium ist eine fertig gebaute Territoriumsflagge mit Zahlenschloss. Es schützt dein Gebiet davor, dass andere Spieler dort bauen, und legt fest, wie viel du selbst bauen darfst.
 
+Wie du Wände, Böden, Dächer und Türen baust, steht unter [Bauen](Bauen). Möbel und Lagerkisten findest du unter [Basiseinrichtung](Basiseinrichtung).
+
 ## Ein Territorium gründen
 
 1. Baue einen Flaggenmast vollständig auf.
