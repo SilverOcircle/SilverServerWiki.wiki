@@ -10,7 +10,7 @@ Das Kochbuch bekommst du beim Sammler ([Händler und Tauschhandel](Haendler-und-
 
 ## Leere Dosen
 
-Viele Gerichte werden in leere Dosen abgefüllt. Eine leere Dose stellst du aus einer Metallplatte und einer Metallsäge her. Leere Dosen bekommst du auch bei Ivan.
+Viele Gerichte werden in leere Dosen abgefüllt. Eine leere Dose stellst du aus einer Metallplatte und einer Metallsäge her. Auf Namalsk bekommst du leere Dosen auch bei Ivan.
 
 ## So kochst du ein Gericht
 

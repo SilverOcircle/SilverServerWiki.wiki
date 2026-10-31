@@ -43,7 +43,7 @@ Am Mikroskop brauchst du vier Dinge:
 3. eine volle Blutkonserve
 4. eine geladene D-Batterie
 
-Ein infiziertes Gehirn bekommst du mit etwas Glück, wenn du einen Zombie zerlegst. Petrischalen findest du in Krankenstationen.
+Ein infiziertes Gehirn bekommst du mit etwas Glück, wenn du einen Zombie zerlegst. Petrischalen findest du in Krankenstationen, auf Chernarus hat sie manchmal auch Dr. Ivan ([Händler und Tauschhandel](Haendler-und-Tauschhandel)).
 
 Leg alles in das Mikroskop und starte mit **Virus untersuchen** die Analyse. Sie dauert **15 Minuten**. Am Mikroskop siehst du den Fortschritt in Prozent. Danach liegt eine Ampulle mit Antikörpern im Mikroskop. Gehirn, Petrischale, Blut und Batterieladung werden dabei verbraucht.
 

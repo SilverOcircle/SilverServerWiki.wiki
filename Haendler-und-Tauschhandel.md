@@ -71,9 +71,18 @@ Yuri bietet seltene Ausrüstung an, zum Beispiel Waffen samt Aufsätzen, Munitio
 
 Artefakte findest du in Anomaliezonen. Dafür brauchst du einen Detektor.
 
-## Ivan
+## Dr. Ivan (Chernarus)
 
-Im äußersten Nordosten von Chernarus steht ein weiterer Händler, auf der Karte als **Ivan** markiert.
+Im äußersten Nordosten von Chernarus steht ein Arzt, auf der Karte als **Dr.Ivan** markiert.
+
+- Er nimmt dasselbe an wie Yuri: **Wodka, Artefakte, gegerbtes Leder und Lederkleidung** (Lederjacke, Lederhose, Lederweste).
+- Er bietet dafür Medizin an, zum Beispiel Antipsychotika, Mittel gegen [Tollwut](Tollwut) und Tollwutimpfstoff, Amphetamin, hämostatisches Verbandmaterial, chirurgische Sets, Tramadol, Tranexam, Sorbifer, Calcium, Metoclopramid, Tetracyclin, Schmerztabletten, Blutbeutel, Bluttest-Sets, Infusionen und Thermometer.
+- Für die Forschung am [Zombievirus](Zombievirus) hat er Petrischalen und leere Spritzen.
+- Sein Angebot wechselt jede Stunde, und er hat nur wenige Dinge gleichzeitig.
+
+## Ivan (Namalsk)
+
+Auf Namalsk steht ein Händler, auf der Karte als **Ivan** markiert.
 
 - Ivan nimmt **Waffen, Magazine und Munition** an.
 - Er bietet dafür Saatgut, Gemüse, Konserven, Getränke, Schmalz, Glasflaschen und leere Dosen an.
