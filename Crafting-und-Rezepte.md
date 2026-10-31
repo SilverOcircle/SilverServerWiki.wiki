@@ -2,7 +2,7 @@
 
 Auf unseren Servern gibt es viele Rezepte, die es im normalen DayZ nicht gibt. Diese Seite sammelt die wichtigsten. Die Grundrezepte findest du auch im Spiel im Server-Menü unter **CRAFTING**.
 
-Möbel und Lagerkisten für deine Basis stehen unter [Basiseinrichtung](Basiseinrichtung), Kochrezepte unter [Kochen](Kochen), Stockhalter und Naturmedizin unter [Bushcraft und Naturmedizin](Bushcraft-und-Naturmedizin).
+Möbel und Lagerkisten für deine Basis stehen unter [Basiseinrichtung](Basiseinrichtung), Kochrezepte unter [Kochen](Kochen), Bushcraft-Bausätze und Naturmedizin unter [Bushcraft und Naturmedizin](Bushcraft-und-Naturmedizin).
 
 ## Improvisierte Werkzeuge und Materialien
 

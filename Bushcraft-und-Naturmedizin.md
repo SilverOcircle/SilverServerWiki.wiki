@@ -1,18 +1,16 @@
 # Bushcraft und Naturmedizin
 
-Mit Holzstöcken, Nägeln und Wildpflanzen baust du einfache Lagereinrichtungen und stellst deine eigene Naturmedizin her. Naturmedizin ersetzt keine richtigen Medikamente, hilft dir aber, wenn du keine hast.
+Mit Holzstöcken, Nägeln und Wildpflanzen baust du einfache Einrichtungen für dein Lager und stellst deine eigene Naturmedizin her. Naturmedizin ersetzt keine richtigen Medikamente, hilft dir aber, wenn du keine hast.
 
 ## Bushcraft-Bausätze
 
 | Bausatz | Zutaten | Wofür |
 |---|---|---|
-| Kleiner Stockhalter | 4 Holzstöcke + 3 Nägel | lagert bis zu 30 Holzstöcke |
-| Großer Stockhalter | 4 Holzstöcke + 6 Nägel | lagert bis zu 88 Holzstöcke |
 | Trockengestell | 2 Holzstöcke + 7 Nägel | trocknet Fleisch und Heilpflanzen |
 | Stockzaun | 2 Holzstöcke + 4 Nägel | einfacher Zaun |
 | Wasserauffänger | 4 Holzstöcke + Jutesack | sammelt im Freien sauberes Regenwasser |
 
-Den Bausatz legst du wie andere Bausätze ab und platzierst ihn. Stockhalter kannst du nur leer abbauen.
+Den Bausatz legst du wie andere Bausätze ab und platzierst ihn.
 
 ## Trockengestell
 
