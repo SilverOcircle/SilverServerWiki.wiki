@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1500" height="500" viewBox="0 0 1500 500" role="img" aria-labelledby="title desc">
-  <title id="title">Silver Server — Survival Wiki</title>
+  <title id="title">GER Überlebensprofis — Überlebenswiki</title>
   <desc id="desc">Dunkler Survival-Banner mit stilisiertem Wald, verlassenem Außenposten und silbernem Kompassschild.</desc>
   <defs>
     <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#26302d"/><stop offset=".52" stop-color="#111715"/><stop offset="1" stop-color="#080b0a"/></linearGradient>
@@ -38,9 +38,9 @@
   <rect x="0" y="0" width="1500" height="500" fill="url(#grain)"/>
   <path d="M78 76h1344M78 424h1344" stroke="#929b91" stroke-opacity=".32" stroke-width="1"/>
   <path d="M78 76h76m1268 0h-76M78 424h76m1268 0h-76" stroke="#bdc2b8" stroke-opacity=".72" stroke-width="3"/>
-  <text x="750" y="367" text-anchor="middle" fill="#080b09" stroke="#080b09" stroke-width="7" paint-order="stroke" font-family="Impact, 'Arial Narrow', sans-serif" font-size="70" font-weight="900" letter-spacing="11">SILVER SERVER</text>
-  <text x="750" y="367" text-anchor="middle" fill="url(#steel)" font-family="Impact, 'Arial Narrow', sans-serif" font-size="70" font-weight="900" letter-spacing="11">SILVER SERVER</text>
+  <text x="750" y="367" text-anchor="middle" fill="#080b09" stroke="#080b09" stroke-width="7" paint-order="stroke" font-family="Impact, 'Arial Narrow', sans-serif" font-size="64" font-weight="900" letter-spacing="8">GER ÜBERLEBENSPROFIS</text>
+  <text x="750" y="367" text-anchor="middle" fill="url(#steel)" font-family="Impact, 'Arial Narrow', sans-serif" font-size="64" font-weight="900" letter-spacing="8">GER ÜBERLEBENSPROFIS</text>
   <path d="M482 388h116m304 0h116" stroke="#838b82" stroke-width="2" opacity=".78"/>
-  <text x="750" y="405" text-anchor="middle" fill="#c1c5bc" font-family="Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="8">SURVIVAL WIKI</text>
-  <text x="750" y="457" text-anchor="middle" fill="#858e84" font-family="Arial, sans-serif" font-size="11" letter-spacing="4" opacity=".8">FIELD NOTES · KNOWLEDGE · SURVIVAL</text>
+  <text x="750" y="405" text-anchor="middle" fill="#c1c5bc" font-family="Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="8">ÜBERLEBENSWIKI</text>
+  <text x="750" y="457" text-anchor="middle" fill="#858e84" font-family="Arial, sans-serif" font-size="11" letter-spacing="4" opacity=".8">WISSEN · ORIENTIERUNG · ÜBERLEBEN</text>
 </svg>

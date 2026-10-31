@@ -1,4 +1,4 @@
-![Silver Server – Survival Wiki](images/banner.svg)
+![GER Überlebensprofis – Überlebenswiki](images/banner.svg)
 
 # Willkommen bei den Überlebensprofis
 
