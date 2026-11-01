@@ -49,6 +49,7 @@ PvE+ heißt: Die Welt ist gefährlich, die anderen Spieler sind es nicht. Spiele
 **Wettbewerbe und Missionen**
 - [Angelwettbewerb](Angelwettbewerb)
 - [Erntewettbewerb](Erntewettbewerb)
+- [Tagesaufgaben](Tagesaufgaben)
 - [Survivor-Missionen](Survivor-Missionen)
 
 **Gesundheit**

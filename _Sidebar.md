@@ -24,6 +24,7 @@
 **Wettbewerbe und Missionen**
 - [Angelwettbewerb](Angelwettbewerb)
 - [Erntewettbewerb](Erntewettbewerb)
+- [Tagesaufgaben](Tagesaufgaben)
 - [Survivor-Missionen](Survivor-Missionen)
 
 **Gesundheit**
