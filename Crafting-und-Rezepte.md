@@ -4,6 +4,20 @@ Auf unseren Servern gibt es viele Rezepte, die es im normalen DayZ nicht gibt. D
 
 Möbel und Lagerkisten für deine Basis stehen unter [Basiseinrichtung](Basiseinrichtung), Kochrezepte unter [Kochen](Kochen), Bushcraft-Bausätze und Naturmedizin unter [Bushcraft und Naturmedizin](Bushcraft-und-Naturmedizin).
 
+## Rezeptbuch im Spiel
+
+Mit der Taste **B** öffnest du **Silvers Rezeptbuch**. Dort stehen alle Rezepte, die es auf dem Server gibt, alphabetisch sortiert. Die Taste kannst du unter **Optionen → Steuerung → Silver Crafting** ändern, der Eintrag heißt **Crafting-Rezepte öffnen**.
+
+- Über das Suchfeld oben findest du ein Rezept nach seinem Namen. Die Liste filtert schon beim Tippen, Groß- und Kleinschreibung spielt keine Rolle.
+- Gibt es mehrere Rezepte mit demselben Namen, steht das Ergebnis in Klammern dahinter, zum Beispiel „Aufteilen (Brett)“.
+- Rechts siehst du das **Ergebnis** mit Menge und Vorschaubild und darunter die **Zutaten**. Steht bei einer Zutat „oder“, kannst du stattdessen auch diesen Gegenstand nehmen.
+- Bei jeder Zutat steht, was mit ihr passiert: **Wird verbraucht**, **Verbrauch** (ein Teil der Menge geht drauf), **Benötigt** oder **mind. Menge** (so viel muss mindestens drin sein) oder **Bleibt erhalten** (Werkzeuge wie Messer).
+- Klickst du auf ein Ergebnis oder eine Zutat, wechselt das Vorschaubild.
+
+Das Rezeptbuch ist nur zum Nachschlagen. Herstellen musst du wie gewohnt im Inventar, indem du die Zutaten miteinander kombinierst.
+
+Schließen kannst du das Rezeptbuch mit **B**, **Escape** oder dem roten X. Während du im Suchfeld tippst, schließt **B** das Menü nicht. Bei offenem Inventar, Chat oder einem anderen Menü öffnet sich das Rezeptbuch nicht.
+
 ## Improvisierte Werkzeuge und Materialien
 
 | Ergebnis | Zutaten |
