@@ -41,6 +41,24 @@ Trägst du zusätzlich zum Helm eine **Motorradjacke**, bist du noch besser gesc
 
 Das gilt auch für Mitfahrer. Wer hinten aufsitzt, sollte also ebenfalls Helm und Jacke tragen.
 
+## Satteltaschen fürs Motorrad
+
+![Motorrad mit Satteltaschen](images/motorrad-satteltaschen.png)
+
+An beide Motorräder kannst du links und rechts je eine **Satteltasche** hängen. So nimmst du auf dem Motorrad mehr mit.
+
+### Herstellen
+
+Kombiniere einen **leeren Schulranzen** mit einem **Ledernähset**. Das Nähset braucht mindestens 15 % Füllstand, und genau so viel wird verbraucht. Die Satteltasche liegt danach neben dir auf dem Boden. Sie hat die Farbe des Schulranzens (rot, grün oder blau) und übernimmt seinen Zustand.
+
+### Was reinpasst
+
+- Jede Tasche hat 6 × 4 Plätze.
+- Außen gibt es zusätzlich Platz für ein Knicklicht, ein Funkgerät und ein Teil am Riemen.
+- Am Riemen hängende Werkzeuge siehst du auch am Motorrad, zum Beispiel Beil, Machete, Brechstange, Säge, Klappspaten, Eispickel, Kompass oder ein Seil. Ein eingeschaltetes Knicklicht leuchtet am Motorrad.
+
+Die Taschen und ihr Inhalt bleiben am Motorrad, auch nach einem Restart. Ist eine Tasche beschädigt, siehst du das auch an ihr.
+
 ## Stromgenerator
 
 Stromgeneratoren sind auf unseren Servern leiser als im normalen DayZ.
