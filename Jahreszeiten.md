@@ -8,6 +8,31 @@ Auf Namalsk gibt es keine Jahreszeitenwechsel.
 
 Temperaturen, Tageslänge und Gartenbau sind wie im normalen DayZ.
 
+## Sommer
+
+- Es ist warm bis heiß. Die Temperaturen liegen ungefähr zwischen 14 und 38 °C.
+- Die Tage sind lang, und die Sonne steht hoch.
+- **In der prallen Sonne wird es deutlich heißer**, vor allem vom Vormittag bis zum frühen Nachmittag. Wolken schwächen das ab, im Schatten und in Gebäuden ist es kühler.
+- Auch in den Bergen bleibt es warm. Mit der Höhe kühlt es kaum ab.
+- Gewitter sind möglich.
+
+### Hitzschlag
+
+Wer im Sommer überhitzt und zu wenig trinkt, bekommt einen **Hitzschlag**. Er baut sich langsam auf und wird mit der Zeit schlimmer:
+
+1. Du verlierst schneller Wasser.
+2. Dein Blick verschwimmt, dir wird zwischendurch heiß, und du bist schneller außer Atem.
+3. Du musst dich übergeben und verlierst dabei Wasser und Nahrung.
+4. Dir wird schwarz vor Augen, du wirst immer wieder kurz ohnmächtig und verlierst Gesundheit.
+
+So beugst du vor und kommst wieder runter:
+
+- **Trink genug.** Mit vollem Wasserhaushalt kommt ein Hitzschlag kaum voran.
+- **Raus aus der Sonne.** Such Schatten oder geh in ein Gebäude, vor allem um die Mittagszeit.
+- **Zieh dich leichter an.** Dicke Jacken, Westen und Mützen heizen dich zusätzlich auf.
+
+Sobald du nicht mehr überhitzt bist, klingt der Hitzschlag nach und nach von selbst ab.
+
 ## Früher Winter
 
 - Es ist deutlich kälter. Tagsüber liegen die Temperaturen ungefähr zwischen −6 und +3 °C.
