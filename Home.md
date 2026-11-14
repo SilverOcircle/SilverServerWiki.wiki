@@ -68,6 +68,7 @@ PvE+ heißt: Die Welt ist gefährlich, die anderen Spieler sind es nicht. Spiele
 - [Fahrzeuge](Fahrzeuge)
 - [Karte und Erkundung](Karte-und-Erkundung)
 - [Funk und PDA](Funk-und-PDA)
+- [Tagebuch](Tagebuch)
 
 ## Kontakt
 
