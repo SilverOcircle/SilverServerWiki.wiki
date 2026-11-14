@@ -143,9 +143,14 @@ Hagebutten und Holunderbeeren geben dir nach dem Essen einen kurzen Immunitätss
 - Aus einer Granate oder einem anderen Sprengmittel und einem Armbrustbolzen wird ein **Explosivbolzen**, aus einer Chemiegranate ein **Chembolzen**. Der Explosivbolzen explodiert beim Einschlag, der Chembolzen setzt giftige Dämpfe frei.
 - Ein Funkgerät, das du eingeschaltet lässt, ist nach dem Einloggen oder einem Restart weiterhin an.
 - Ein Bart wächst nach etwa zwölf Stunden Spielzeit. Rasieren können sich nur männliche Charaktere.
-- Mit einer Brille kannst du beim Heranzoomen mit dem Auge weiter sehen.
 - Ein Kompass nutzt sich beim Öffnen und Schließen etwas ab.
 - Steinmesser eignen sich nicht für Finisher. Beim Herstellen eines Steinmessers nimmt der Stein mehr Schaden.
+
+## Brillen
+
+<img src="images/brille-duenn.png" alt="Brille mit dünnem Rahmen" width="45%"> <img src="images/brille-dick.png" alt="Brille mit dickem Rahmen" width="45%">
+
+Mit einer Brille siehst du beim Heranzoomen mit dem Auge deutlich weiter. Das gilt für die Brille mit dünnem und die mit dickem Rahmen.
 
 ## Zusammenlegen
 
