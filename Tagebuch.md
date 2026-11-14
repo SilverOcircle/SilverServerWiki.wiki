@@ -1,6 +1,6 @@
 # Tagebuch
 
-Dein Charakter führt ein Tagebuch. Er schreibt es von selbst und hält darin die wichtigen Momente seines Lebens fest: wo er herkommt, wohin er gereist ist, was er erlebt hat und wie er gestorben ist. Jeder Eintrag bekommt Datum und Uhrzeit.
+Dein Charakter führt ein Tagebuch. Du musst nichts hineinschreiben, er erledigt das selbst. Jeder Eintrag bekommt Datum und Uhrzeit.
 
 ## Das Tagebuch öffnen
 
@@ -20,22 +20,11 @@ Das Tagebuch hebt die letzten 20 Kapitel mit je bis zu 100 Einträgen auf.
 
 ## Was im Tagebuch landet
 
-Das Tagebuch schreibt nicht alles auf, sondern nur besondere Momente. Dazu gehören zum Beispiel:
+Das verrät dir dieses Wiki nicht. Nur so viel: Dein Charakter schreibt nicht über jede Kleinigkeit. Er notiert, was ihm wichtig ist, was ihn überrascht, was ihm Angst macht und was er beinahe nicht überlebt hätte. Manchmal sind es große Ereignisse, manchmal nur ein Gedanke in einer kalten Nacht.
 
-- **Reisen**: wenn du eine neue Ortschaft erreichst, an einen bekannten Ort zurückkehrst oder Militärbasen, Flugplätze, Ruinen und Seen entdeckst
-- **Strecke und Zeit**: wie weit du schon gelaufen bist und wie lange du schon überlebst
-- **Kämpfe und Jagd**: der erste getötete Infizierte und weitere Meilensteine, das erste erlegte Tier jeder Art, der erste gefangene Fisch
-- **Funde**: besondere Gegenstände wie Karte, Kompass, Funkgerät oder Gasmaske, Nahrung, wenn du hungrig bist, und die erste Waffe
-- **Lager und Basis**: das erste Zelt, der erste Bau, dein eigenes Territorium, die Rückkehr ins Lager und wenn dich jemand in sein Lager aufnimmt
-- **Hilfe**: wenn dich ein anderer Spieler verarztet oder du jemandem hilfst
-- **Gesundheit**: knapp überlebte Momente, Verletzungen, Krankheitssymptome und überstandene Krankheiten
-- **Schlaf, Wetter und Umgebung**: wie du geschlafen hast, Nächte, Regen, Schnee, Kälte, Wärme am Feuer und besondere Wetterereignisse
-- **Psyche**: wenn deine [Psyche](Psyche) stark leidet und wenn es dir wieder besser geht
-- **Besondere Erlebnisse**: zum Beispiel wenn dich ein [Schamane](Gefahren-in-der-Welt#schamanen) verschleppt oder du gefesselt wirst
-- **Wettbewerbe**: eingereichte Trophäen beim [Angelwettbewerb](Angelwettbewerb) und abgeholte Gewinne
-- **Tod**: woran und wo du gestorben bist und wie lange du überlebt hast
+Lies ab und zu nach. Vielleicht erfährst du über dein eigenes Überleben mehr, als dir bewusst war.
 
-Krankheiten nennt das Tagebuch nie beim Namen. Es beschreibt nur, wie du dich fühlst. Was du wirklich hast, musst du selbst herausfinden, zum Beispiel mit einem Bluttest.
+Eines solltest du wissen: Das Tagebuch schreibt auf, wie sich dein Charakter fühlt, nicht, was ihm fehlt. Was du wirklich hast, musst du selbst herausfinden.
 
 ## Das Tagebuch eines Toten lesen
 
