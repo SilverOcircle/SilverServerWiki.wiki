@@ -23,7 +23,7 @@ Diese Tasten sind voreingestellt. Du kannst sie in den DayZ-Steuerungsoptionen �
 
 ## Was hier anders ist als in Vanilla-DayZ
 
-- Auf Chernarus gibt es Fahrzeuge. Auf Namalsk gibt es nur Boote, dort bist du an Land zu Fuß unterwegs. Auf dem Motorrad rettet dich ein Helm bei Stürzen ([Fahrzeuge](Fahrzeuge)).
+- Auf Chernarus gibt es Fahrzeuge. Auf Namalsk gibt es nur Boote, dort bist du an Land zu Fuß unterwegs ([Fahrzeuge](Fahrzeuge)).
 - Bei vielen Krankheiten zeigt das Spiel kein Krankheitssymbol. Ein Bluttest verrät dir, was du hast ([Überlebensmechaniken](Ueberlebensmechaniken#krankheiten-erkennen)).
 - Viele gefundene Gegenstände sind verschmutzt. Bei Verbänden und anderen medizinischen Dingen kann das zu Infektionen führen ([Wundinfektion](Wundinfektion)).
 - Die [Infizierten](Infizierte) hören, riechen und suchen nach dir und brechen Türen auf.

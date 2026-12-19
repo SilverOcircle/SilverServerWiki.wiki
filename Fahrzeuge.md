@@ -18,28 +18,7 @@ Einen beschädigten Kühler kannst du mit Epoxidharz reparieren.
 
 ## Motorrad fahren
 
-Auf dem Motorrad entscheidet dein Helm darüber, ob du einen schweren Sturz überlebst.
-
-**Ohne Helm** endet ein schwerer Sturz tödlich, wie im normalen DayZ.
-
-**Mit Helm** überlebst du auch einen schweren Sturz, bist danach aber übel zugerichtet:
-
-- Du wirst bewusstlos.
-- Deine Gesundheit ist sehr niedrig.
-- Du brichst dir die Beine.
-
-Bei leichteren Stürzen halbiert der Helm den Schaden.
-
-Als Helm zählt jede intakte Kopfbedeckung mit Aufprallschutz, zum Beispiel ein Motorradhelm oder ein ballistischer Helm. Mützen und Hüte schützen nicht.
-
-### Motorradjacke
-
-Trägst du zusätzlich zum Helm eine **Motorradjacke**, bist du noch besser geschützt:
-
-- Bei leichteren Stürzen bekommst du nur etwa ein Drittel des Schadens ab.
-- Nach einem schweren Sturz bleibt dir mehr Gesundheit übrig.
-
-Das gilt auch für Mitfahrer. Wer hinten aufsitzt, sollte also ebenfalls Helm und Jacke tragen.
+Stürze mit dem Motorrad funktionieren wie im normalen DayZ: Je heftiger der Aufprall, desto schwerer die Verletzungen. **Ein schwerer Sturz ist tödlich**, auch für Mitfahrer.
 
 ## Satteltaschen fürs Motorrad
 
