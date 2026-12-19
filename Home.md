@@ -9,7 +9,7 @@ Das ist das Spielerhandbuch für **GER Überlebensprofis**, unsere deutschsprach
 Wir betreiben zwei Server:
 
 - **Chernarus** ist unser Hauptserver. Hier wechseln von Zeit zu Zeit die Jahreszeiten, und es gibt Überlebenden-Missionen.
-- **Namalsk** ist die kalte Insel im Norden mit eigenen Wetterereignissen.
+- **Namalsk** ist die kalte Insel im Norden mit eigenen Wetterereignissen und [den Gestrandeten](Gestrandete).
 
 Dieses Wiki beschreibt in erster Linie Chernarus. Wo sich Namalsk unterscheidet, steht es dabei.
 
@@ -62,6 +62,7 @@ PvE+ heißt: Die Welt ist gefährlich, die anderen Spieler sind es nicht. Spiele
 
 **Welt und Überleben**
 - [Infizierte](Infizierte)
+- [Die Gestrandeten (Namalsk)](Gestrandete)
 - [Gefahren in der Welt](Gefahren-in-der-Welt)
 - [Anomalien und Artefakte](Anomalien-und-Artefakte)
 - [Überlebensmechaniken](Ueberlebensmechaniken)

@@ -37,6 +37,7 @@
 
 **Welt und Überleben**
 - [Infizierte](Infizierte)
+- [Die Gestrandeten (Namalsk)](Gestrandete)
 - [Gefahren in der Welt](Gefahren-in-der-Welt)
 - [Anomalien und Artefakte](Anomalien-und-Artefakte)
 - [Überlebensmechaniken](Ueberlebensmechaniken)

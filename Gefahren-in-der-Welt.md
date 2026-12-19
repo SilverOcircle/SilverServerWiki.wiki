@@ -37,6 +37,10 @@ Schamanen tragen einen Taser. Trifft dich einer:
 
 Sind andere Spieler im Umkreis von etwa 50 Metern, findet keine Entführung statt. In der Gruppe bist du also sicherer.
 
+## Die Gestrandeten
+
+Auf Namalsk ziehen von der KI gesteuerte Überlebende über die Insel, die Gestrandeten. Manche lassen dich in Ruhe, andere greifen dich an. Mehr dazu auf der Seite [Die Gestrandeten](Gestrandete).
+
 ## Tiere, die dich wittern
 
 Raubtiere riechen dich, wenn du nach Fleisch und Blut riechst. Dann können in der Umgebung Wölfe oder sogar ein Bär auftauchen.
